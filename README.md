@@ -1,1 +1,1 @@
-# merkato_store
+# merkato-store
